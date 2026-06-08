@@ -1,4 +1,4 @@
-const API_KEY = "0480b869e1f906228dbe09154406ac73";
+const API_KEY = "";
 const BASE_URL = "https://api.themoviedb.org/3";
 
 export const getPopularMovies = async () => {
